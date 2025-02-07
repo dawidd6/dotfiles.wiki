@@ -38,6 +38,19 @@ This is for Ubuntu Desktop specifically.
 
 1. Go to https://flathub.org/setup/Ubuntu.
 2. Follow instructions there.
+3. Create `/etc/apparmor.d/bwrap` file with below contents:
+    ```
+    abi <abi/4.0>,
+    include <tunables/global>
+
+    profile bwrap /usr/bin/bwrap flags=(unconfined) {
+      userns,
+
+      # Site-specific additions and overrides. See local/README for details.
+      include if exists <local/bwrap>
+    }
+    ```
+4. Run `sudo systemctl reload apparmor`.
 
 ### Install Google Chrome
 
