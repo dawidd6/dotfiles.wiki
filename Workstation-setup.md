@@ -34,9 +34,6 @@ This is for Ubuntu Desktop specifically.
 1. Run `sudo apt install flatpak`.
 1. Run `flatpak --user remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo`.
 1. REBOOT!
-
-### Install GNOME software
-
 1. Run `sudo apt install gnome-software gnome-software-plugin-flatpak`.
 
 ### Install virt-manager
