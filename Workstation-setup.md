@@ -29,17 +29,15 @@ This is for Ubuntu Desktop specifically.
 
 1. Run `sudo apt install uidmap`.
 
-### Install flatpak
-
-1. Run `sudo apt install flatpak`.
-1. Run `flatpak --user remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo`.
-1. REBOOT!
-1. Run `sudo apt install gnome-software gnome-software-plugin-flatpak`.
-
 ### Install virt-manager
 
 1. Run `sudo apt install virt-manager virtiofsd`.
 2. Run `sudo usermod -aG kvm,libvirt $USER`.
+
+### Install flatpak
+
+1. Go to https://flathub.org/setup/Ubuntu.
+2. Follow instructions there.
 
 ### Install Google Chrome
 
