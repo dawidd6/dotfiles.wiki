@@ -89,7 +89,9 @@ This is for Ubuntu Desktop specifically.
 
 ### Set up dotfiles
 
-1. Run `nix-shell -p chezmoi --run "chezmoi init --apply dawidd6"`.
+1. Run `git clone https://github.com/dawidd6/dotfiles ~/.dotfiles`.
+1. Run `cd ~/.dotfiles`.
+1. Run `nix-shell -p stow --run "stow common personal/work"`.
 
 ### Set up desktop
 
