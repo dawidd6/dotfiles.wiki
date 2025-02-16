@@ -11,7 +11,7 @@ This is for Ubuntu Desktop specifically.
 1. Add as root `amdgpu.abmlevel=0` to `GRUB_CMDLINE_LINUX_DEFAULT` in `/etc/default/grub`.
 2. Run `sudo update-grub`.
 
-### Set auto unlock of GNOME keyring with LUKS passphrse
+### Set auto unlock of GNOME keyring with LUKS passphrase
 
 1. Enable user auto-login in settings.
 1. Run `sudo apt install keyutils`.
