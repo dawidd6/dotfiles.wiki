@@ -52,9 +52,9 @@ This is for Ubuntu Desktop specifically.
     ```
 4. Run `sudo systemctl reload apparmor`.
 
-### Install Google Chrome
+### Install Brave
 
-1. Go to https://www.google.com/chrome.
+1. Go to https://brave.com/linux.
 2. Follow instructions there.
 
 ### Install 1Password
