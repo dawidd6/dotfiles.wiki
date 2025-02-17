@@ -19,11 +19,19 @@ This is for Ubuntu Desktop specifically.
 1. Append ` use_authtok` to `pam_gnome_keyring.so` line in `/etc/pam.d/common-password`.
 1. Run `sudo update-initramfs -u -k all`.
 
-### Remove snapd
+### Revert fonts to better ones
 
-1. Run `sudo apt purge snapd`.
-2. Run `sudo apt-mark hold snapd`.
-3. Run `rm -rf ~/snap`.
+1. Run `sudo apt install fonts-ubuntu-classic`.
+1. Run `sudo apt purge fonts-noto-core`.
+1. Run `sudo apt-mark hold fonts-ubuntu fonts-noto-core`.
+
+### Install nerd fonts
+
+1. Go to https://www.nerdfonts.com/font-downloads
+1. Download UbuntuMono fonts.
+1. Run `mkdir -p ~/.local/share/fonts`.
+1. Run `unzip -o ~/Downloads/UbuntuMono.zip -d ~/.local/share/fonts`.
+1. Run `fc-cache -fv`.
 
 ### Install uidmap for podman
 
@@ -89,16 +97,11 @@ This is for Ubuntu Desktop specifically.
 1. Go to https://mega.io/desktop.
 2. Follow instructions there.
 
-### Set up fonts
+### Remove snapd
 
-1. Go to https://www.nerdfonts.com/font-downloads and download UbuntuMono.
-2. Run `mkdir -p ~/.local/share/fonts`.
-3. Run `unzip -o ~/Downloads/UbuntuMono.zip -d ~/.local/share/fonts`.
-4. Run `sudo apt install fonts-ubuntu-classic`.
-5. Run `sudo apt purge fonts-noto-core`.
-6. Run `sudo apt-mark hold fonts-noto-core`.
-7. Run `sudo fc-cache -fv`.
-8. Run `fc-cache -fv`.
+1. Run `sudo apt purge snapd`.
+2. Run `sudo apt-mark hold snapd`.
+3. Run `rm -rf ~/snap`.
 
 ### Set up dotfiles
 
