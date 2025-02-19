@@ -42,24 +42,6 @@ This is for Ubuntu Desktop specifically.
 1. Run `sudo apt install virt-manager virtiofsd`.
 2. Run `sudo usermod -aG kvm,libvirt $USER`.
 
-### Install flatpak
-
-1. Go to https://flathub.org/setup/Ubuntu.
-2. Follow instructions there.
-3. Create `/etc/apparmor.d/bwrap` file with below contents:
-    ```
-    abi <abi/4.0>,
-    include <tunables/global>
-
-    profile bwrap /usr/bin/bwrap flags=(unconfined) {
-      userns,
-
-      # Site-specific additions and overrides. See local/README for details.
-      include if exists <local/bwrap>
-    }
-    ```
-4. Run `sudo systemctl reload apparmor`.
-
 ### Install Brave
 
 1. Go to https://brave.com/linux.
@@ -71,9 +53,7 @@ This is for Ubuntu Desktop specifically.
 2. Follow instructions there.
 3. Run `sudo apt update`.
 4. Run `sudo apt install 1password-cli`.
-6. Open Ignition app.
-7. Add 1Password to the autostart list.
-8. Modify Exec line to include `--silent` flag.
+7. Add 1Password to the autostart list, including `--silent` flag in Exec field.
 
 ### Install VSCode
 
@@ -95,12 +75,6 @@ This is for Ubuntu Desktop specifically.
 
 1. Go to https://mega.io/desktop.
 2. Follow instructions there.
-
-### Remove snapd
-
-1. Run `sudo apt purge snapd`.
-2. Run `sudo apt-mark hold snapd`.
-3. Run `rm -rf ~/snap`.
 
 ### Set up dotfiles
 
