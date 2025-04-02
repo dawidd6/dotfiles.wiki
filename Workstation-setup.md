@@ -64,7 +64,7 @@ This is for Ubuntu Desktop specifically.
 
 1. Go to https://github.com/zabbly/incus.
 2. Follow instructions there.
-3. Run `sudo adduser $USER incus`.
+3. Run `sudo adduser $USER incus-admin`.
 
 ### Install flox (Nix)
 
