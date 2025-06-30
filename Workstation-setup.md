@@ -4,12 +4,12 @@ This is for Ubuntu Desktop specifically.
 
 1. Enroll fingerprints in settings.
 1. Run `sudo pam-auth-update`.
-2. Select the fingerprint checkbox.
+1. Select the fingerprint checkbox.
 
 ### Disable AMD panel power savings
 
 1. Add as root `amdgpu.abmlevel=0` to `GRUB_CMDLINE_LINUX_DEFAULT` in `/etc/default/grub`.
-2. Run `sudo update-grub`.
+1. Run `sudo update-grub`.
 
 ### Set auto unlock of GNOME keyring with LUKS passphrase
 
@@ -21,9 +21,11 @@ This is for Ubuntu Desktop specifically.
 
 ### Replace snap with flatpak
 
+1. Run `sudo apt purge snapd`.
+1. Run `rm -rf ~/snap`.
 1. Go to https://flathub.org/setup/Ubuntu.
-2. Follow instructions there.
-3. TODO theme?
+1. Follow instructions there.
+1. TODO theme?
 
 ### Revert fonts to better ones
 
@@ -46,41 +48,41 @@ This is for Ubuntu Desktop specifically.
 ### Install virt-manager
 
 1. Run `sudo apt install virt-manager virtiofsd`.
-2. Run `sudo usermod -aG kvm,libvirt $USER`.
+1. Run `sudo usermod -aG kvm,libvirt $USER`.
 
 ### Install Brave
 
 1. Go to https://brave.com/linux.
-2. Follow instructions there.
+1. Follow instructions there.
 
 ### Install 1Password
 
 1. Go to https://1password.com/downloads/linux.
-2. Follow instructions there.
-3. Run `sudo apt update`.
-4. Run `sudo apt install 1password-cli`.
-7. Add 1Password to the autostart list, including `--silent` flag in Exec field.
+1. Follow instructions there.
+1. Run `sudo apt update`.
+1. Run `sudo apt install 1password-cli`.
+1. Add 1Password to the autostart list, including `--silent` flag in Exec field.
 
 ### Install VSCode
 
 1. Go to https://code.visualstudio.com/download.
-2. Follow instructions there.
+1. Follow instructions there.
 
 ### Install incus
 
 1. Go to https://github.com/zabbly/incus.
-2. Follow instructions there.
-3. Run `sudo adduser $USER incus-admin`.
+1. Follow instructions there.
+1. Run `sudo adduser $USER incus-admin`.
 
 ### Install flox (Nix)
 
 1. Go to https://flox.dev.
-2. Follow instructions there.
+1. Follow instructions there.
 
 ### Install MEGA
 
 1. Go to https://mega.io/desktop.
-2. Follow instructions there.
+1. Follow instructions there.
 
 ### Set up dotfiles
 
@@ -91,5 +93,5 @@ This is for Ubuntu Desktop specifically.
 ### Set up desktop
 
 1. Open SaveDesktop app.
-2. Import `desktop.sd.tar.gz` file from MEGA drive.
-3. Log out and log back in.
+1. Import `desktop.sd.tar.gz` file from MEGA drive.
+1. Log out and log back in.
