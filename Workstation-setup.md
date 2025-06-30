@@ -42,6 +42,12 @@ This is for Ubuntu Desktop specifically.
 1. Run `sudo apt install virt-manager virtiofsd`.
 2. Run `sudo usermod -aG kvm,libvirt $USER`.
 
+### Install flatpak
+
+1. Go to https://flathub.org/setup/Ubuntu.
+2. Follow instructions there.
+3. TODO theme?
+
 ### Install Brave
 
 1. Go to https://brave.com/linux.
