@@ -19,6 +19,13 @@ This is for Ubuntu Desktop specifically.
 1. Append ` use_authtok` to `pam_gnome_keyring.so` line in `/etc/pam.d/common-password`.
 1. Run `sudo update-initramfs -u -k all`.
 
+### Replace snap with flatpak
+
+1. Run `sudo apt purge snapd`.
+1. Run `rm -rf ~/snap`.
+1. Go to https://flathub.org/setup/Ubuntu.
+1. Follow instructions there.
+
 ### Revert fonts to better ones
 
 1. Run `sudo apt install fonts-ubuntu-classic`.
