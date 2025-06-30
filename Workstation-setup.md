@@ -25,7 +25,6 @@ This is for Ubuntu Desktop specifically.
 1. Run `rm -rf ~/snap`.
 1. Go to https://flathub.org/setup/Ubuntu.
 1. Follow instructions there.
-1. TODO theme?
 
 ### Revert fonts to better ones
 
