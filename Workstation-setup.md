@@ -19,6 +19,12 @@ This is for Ubuntu Desktop specifically.
 1. Append ` use_authtok` to `pam_gnome_keyring.so` line in `/etc/pam.d/common-password`.
 1. Run `sudo update-initramfs -u -k all`.
 
+### Replace snap with flatpak
+
+1. Go to https://flathub.org/setup/Ubuntu.
+2. Follow instructions there.
+3. TODO theme?
+
 ### Revert fonts to better ones
 
 1. Run `sudo apt install fonts-ubuntu-classic`.
@@ -41,12 +47,6 @@ This is for Ubuntu Desktop specifically.
 
 1. Run `sudo apt install virt-manager virtiofsd`.
 2. Run `sudo usermod -aG kvm,libvirt $USER`.
-
-### Install flatpak
-
-1. Go to https://flathub.org/setup/Ubuntu.
-2. Follow instructions there.
-3. TODO theme?
 
 ### Install Brave
 
