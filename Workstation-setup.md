@@ -22,8 +22,9 @@ This is for Ubuntu Desktop specifically.
 ### Replace snap with flatpak
 
 1. Run `sudo apt purge snapd`.
+1. Run `sudo apt-mark hold snapd`.
 1. Run `rm -rf ~/snap`.
-1. Go to https://flathub.org/setup/Ubuntu.
+1. Go to https://flathub.org/setup/Ubuntu (don't install gnome-software).
 1. Follow instructions there.
 
 ### Revert fonts to better ones
