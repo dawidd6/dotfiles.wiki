@@ -93,5 +93,5 @@ This is for Ubuntu Desktop specifically.
 ### Set up desktop
 
 1. Open SaveDesktop app.
-1. Import `desktop.sd.tar.gz` file from MEGA drive.
+1. Import `desktop.sd.zip` file from MEGA drive.
 1. Log out and log back in.
