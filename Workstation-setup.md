@@ -83,12 +83,4 @@ This is for Ubuntu Desktop specifically.
 
 ### Set up dotfiles
 
-1. Run `git clone https://github.com/dawidd6/dotfiles ~/.dotfiles`.
-1. Run `cd ~/.dotfiles`.
-1. Run `nix-shell -p stow --run "stow common personal/work"`.
-
-### Set up desktop
-
-1. Open SaveDesktop app.
-1. Import `desktop.sd.zip` file from MEGA drive.
-1. Log out and log back in.
+1. Run `nix-shell -p chezmoi --run "chezmoi init --apply dawidd6"`.
