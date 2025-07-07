@@ -26,9 +26,9 @@ This is for Ubuntu Desktop specifically.
 
 ### Revert fonts to better ones
 
+1. Run `sudo apt purge fonts-noto-core`.
 1. Run `sudo apt install fonts-ubuntu-classic`.
 1. Change fonts from `Ubuntu Sans` to `Ubuntu` in tweaks.
-1. Run `sudo apt purge fonts-noto-core`.
 
 ### Install nerd fonts
 
