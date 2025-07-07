@@ -28,7 +28,6 @@ This is for Ubuntu Desktop specifically.
 
 1. Run `sudo apt install fonts-ubuntu-classic`.
 1. Run `sudo apt purge fonts-noto-core`.
-1. Run `sudo apt-mark hold fonts-ubuntu fonts-noto-core`.
 
 ### Install nerd fonts
 
@@ -83,4 +82,4 @@ This is for Ubuntu Desktop specifically.
 
 ### Set up dotfiles
 
-1. Run `nix-shell -p chezmoi --run "chezmoi init --apply dawidd6"`.
+1. Run `nix run nixpkgs#chezmoi -- init --apply dawidd6"`.
