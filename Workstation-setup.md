@@ -76,11 +76,10 @@ This is for Ubuntu Desktop specifically.
 1. Go to https://flox.dev.
 1. Follow instructions there.
 
-### Install MEGA
-
-1. Go to https://mega.io/desktop.
-1. Follow instructions there.
-
 ### Set up dotfiles
 
 1. Run `nix run nixpkgs#chezmoi -- init --apply dawidd6"`.
+
+### Restore backup
+
+1. Go to Drive and restore backup.
