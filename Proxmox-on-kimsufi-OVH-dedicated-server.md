@@ -1,9 +1,9 @@
 # Set up networking
 
-	We need a second network bridge interface to give VMs IP addresses. That requires:
-	- a DHCP server (`dnsmasq`)
-	- packet forwarding (`sysctl`)
-	- masquerading (`iptables`)
+We need a second network bridge interface to give VMs IP addresses. That requires:
+- a DHCP server (`dnsmasq`)
+- packet forwarding (`sysctl`)
+- masquerading (`iptables`)
 
 ## Step by step guide
 
