@@ -52,14 +52,6 @@ This is for Ubuntu Desktop specifically.
 1. Go to https://brave.com/linux.
 1. Follow instructions there.
 
-### Install 1Password
-
-1. Go to https://1password.com/downloads/linux.
-1. Follow instructions there.
-1. Run `sudo apt update`.
-1. Run `sudo apt install 1password-cli`.
-1. Add 1Password to the autostart list, including `--silent` flag in Exec field.
-
 ### Install VSCode
 
 1. Go to https://code.visualstudio.com/download.
