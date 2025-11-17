@@ -38,40 +38,6 @@ This is for Ubuntu Desktop specifically.
 1. Run `unzip -o ~/Downloads/UbuntuMono.zip -d ~/.local/share/fonts`.
 1. Run `fc-cache -fv`.
 
-### Install uidmap for podman
-
-1. Run `sudo apt install uidmap`.
-
-### Install virt-manager
-
-1. Run `sudo apt install virt-manager virtiofsd`.
-1. Run `sudo usermod -aG kvm,libvirt $USER`.
-
-### Install Brave
-
-1. Go to https://brave.com/linux.
-1. Follow instructions there.
-
-### Install VSCode
-
-1. Go to https://code.visualstudio.com/download.
-1. Follow instructions there.
-
-### Install incus
-
-1. Go to https://github.com/zabbly/incus.
-1. Follow instructions there.
-1. Run `sudo adduser $USER incus-admin`.
-
-### Install flox (Nix)
-
-1. Go to https://flox.dev.
-1. Follow instructions there.
-
 ### Set up dotfiles
 
 1. Run `nix run nixpkgs#chezmoi -- init --apply dawidd6"`.
-
-### Restore backup
-
-1. Go to Drive and restore backup.
