@@ -16,6 +16,11 @@
 1. Run `sudo dnf install gnome-themes-extra`.
 1. Run `gsettings set org.gnome.desktop.interface gtk-theme "Adwaita-dark"`.
 
+### Set up gdm
+
+1. Run `sudo cp ~/.config/monitors.xml /etc/xdg/`.
+1. Run `sudo restorecon /etc/xdg/monitors.xml`.
+
 ### Set up devcontainers
 
 1. Run `sudo flatpak override --filesystem=/tmp com.visualstudio.code`.
