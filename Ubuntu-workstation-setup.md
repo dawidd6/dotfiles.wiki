@@ -1,5 +1,3 @@
-This is for Ubuntu Desktop specifically.
-
 ### Enable fingerprint authentication
 
 1. Enroll fingerprints in settings.
