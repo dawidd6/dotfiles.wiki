@@ -20,6 +20,11 @@
 1. Run `sudo dnf install nix`.
 1. Run `sudo systemctl enable --now nix-daemon`.
 
+### Set up dark theme
+
+1. Run `sudo dnf install gnome-themes-extra`.
+1. Run `gsettings set org.gnome.desktop.interface gtk-theme "Adwaita-dark"`.
+
 ### Set up dotfiles
 
 1. Run `nix run nixpkgs#chezmoi -- init --apply dawidd6`.
