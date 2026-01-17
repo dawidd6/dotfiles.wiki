@@ -25,6 +25,12 @@
 1. Run `sudo dnf install gnome-themes-extra`.
 1. Run `gsettings set org.gnome.desktop.interface gtk-theme "Adwaita-dark"`.
 
+### Set up devcontainers
+
+1. Run `sudo flatpak override --filesystem=/tmp com.visualstudio.code`.
+1. Run `mkdir -p /home/dawidd6/.var/app/com.visualstudio.code/data/node_modules/bin`.
+1. Run `ln -s /app/bin/host-spawn /home/dawidd6/.var/app/com.visualstudio.code/data/node_modules/bin/podman`.
+
 ### Set up dotfiles
 
 1. Run `nix run nixpkgs#chezmoi -- init --apply dawidd6`.
