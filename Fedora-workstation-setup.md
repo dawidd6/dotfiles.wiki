@@ -12,6 +12,7 @@
 1. Download UbuntuMono and Ubuntu fonts.
 1. Run `mkdir -p ~/.local/share/fonts`.
 1. Run `unzip -o ~/Downloads/UbuntuMono.zip -d ~/.local/share/fonts`.
+1. Run `unzip -o ~/Downloads/Ubuntu.zip -d ~/.local/share/fonts`.
 1. Run `fc-cache -fv`.
 
 ### Set up dotfiles
