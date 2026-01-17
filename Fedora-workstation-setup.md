@@ -15,6 +15,11 @@
 1. Run `unzip -o ~/Downloads/Ubuntu.zip -d ~/.local/share/fonts`.
 1. Run `fc-cache -fv`.
 
+### Install Nix
+
+1. Run `sudo dnf install nix`.
+1. Run `sudo systemctl enable --now nix-daemon`.
+
 ### Set up dotfiles
 
 1. Run `nix run nixpkgs#chezmoi -- init --apply dawidd6"`.
