@@ -38,4 +38,4 @@
 
 ### Set up dotfiles
 
-1. Run `nix run nixpkgs#chezmoi -- init --apply dawidd6"`.
+1. Run `nix run nixpkgs#chezmoi -- init --apply dawidd6`.
