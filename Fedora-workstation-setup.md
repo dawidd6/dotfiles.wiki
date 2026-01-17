@@ -28,8 +28,8 @@
 ### Set up devcontainers
 
 1. Run `sudo flatpak override --filesystem=/tmp com.visualstudio.code`.
-1. Run `mkdir -p /home/dawidd6/.var/app/com.visualstudio.code/data/node_modules/bin`.
-1. Run `ln -s /app/bin/host-spawn /home/dawidd6/.var/app/com.visualstudio.code/data/node_modules/bin/podman`.
+1. Run `mkdir -p ~/.var/app/com.visualstudio.code/data/node_modules/bin`.
+1. Run `ln -s /app/bin/host-spawn ~/.var/app/com.visualstudio.code/data/node_modules/bin/podman`.
 
 ### Set up dotfiles
 
