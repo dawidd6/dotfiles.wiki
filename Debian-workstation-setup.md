@@ -44,3 +44,8 @@
 1. Run `unzip -o ~/Downloads/UbuntuMono.zip -d ~/.local/share/fonts`.
 1. Run `unzip -o ~/Downloads/Ubuntu.zip -d ~/.local/share/fonts`.
 1. Run `fc-cache -fv`.
+
+### Set up dark theme
+
+1. Run `sudo apt install gnome-themes-extra`.
+1. Run `gsettings set org.gnome.desktop.interface gtk-theme "Adwaita-dark"`.
