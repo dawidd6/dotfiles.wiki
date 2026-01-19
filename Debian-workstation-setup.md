@@ -35,3 +35,12 @@
 1. Enroll fingerprints in settings.
 1. Run `sudo pam-auth-update`.
 1. Select the fingerprint checkbox.
+
+### Install nerd fonts
+
+1. Go to https://www.nerdfonts.com/font-downloads
+1. Download UbuntuMono and Ubuntu fonts.
+1. Run `mkdir -p ~/.local/share/fonts`.
+1. Run `unzip -o ~/Downloads/UbuntuMono.zip -d ~/.local/share/fonts`.
+1. Run `unzip -o ~/Downloads/Ubuntu.zip -d ~/.local/share/fonts`.
+1. Run `fc-cache -fv`.
