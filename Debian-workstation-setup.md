@@ -32,6 +32,7 @@
 
 ### Enable fingerprint authentication
 
+1. Run `sudo apt install fprintd libpam-fprintd`.
 1. Enroll fingerprints in settings.
 1. Run `sudo pam-auth-update`.
 1. Select the fingerprint checkbox.
