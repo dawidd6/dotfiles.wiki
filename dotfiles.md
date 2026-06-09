@@ -3,7 +3,9 @@
 1. Initialize dotfiles:
 
     ```sh
-    git -c remote.origin.fetch='+refs/heads/*:refs/remotes/origin/*' --bare clone https://github.com/dawidd6/dotfiles ~/.dotfiles
+    git clone --bare https://github.com/dawidd6/dotfiles ~/.dotfiles
+    git --git-dir ~/.dotfiles config remote.origin.fetch '+refs/heads/*:refs/remotes/origin/*'
+    git --git-dir ~/.dotfiles fetch origin
     git --git-dir ~/.dotfiles --work-tree ~ checkout
     ```
 
