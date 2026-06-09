@@ -1,5 +1,3 @@
-# dotfiles
-
 1. Install [Homebrew](https://brew.sh).
 
 1. Initialize dotfiles:
