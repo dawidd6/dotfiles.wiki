@@ -1,5 +1,3 @@
-1. Install [Homebrew](https://brew.sh) (remember to install system dependencies!).
-
 1. Run script:
 
     ```sh
